@@ -1,0 +1,1 @@
+I created this website as an extracurricular activity for my biology teacher. I was in sixth grade science on December 27, 2026. My goal is to return in five years and be the wealthiest person, richer than the richest families and Elon Musk.
